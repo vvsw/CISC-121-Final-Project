@@ -77,7 +77,7 @@ The five kinds of step are **Start**, **Split** (a range is cut in half), **Comp
 ![Demo Screenshot](demo.PNG)
 
 
-**Example run (4 items), copied from the app's step banners:**
+**Example run (4 items):**
 
 Input:
 ```
@@ -102,7 +102,7 @@ Scores: Books 9.5, Kitchen plates 46.7, Phone chargers 52.95, Toolbox 20.3.
 | 12 | Merge finished | Books is copied over. Positions 1-4 are sorted |
 | 13 | Finished | **Phone chargers → Kitchen plates → Toolbox → Books**, using 5 comparisons |
 
-The built-in **Load example list** button loads a 12-item list that sorts in 55 steps with 31 comparisons.
+The **Load example list** button loads a 12-item list that sorts in 55 steps with 31 comparisons.
 
 ---
 
@@ -217,7 +217,7 @@ gradio==6.33.0
 **Live app:** https://cisc-121-final-project.onrender.com/
 **GitHub repo:** https://github.com/vvsw/CISC-121-Final-Project
 
-How it was deployed (Render → New → **Web Service** → connect the GitHub repo):
+How it was deployed:
 
 | Setting | Value |
 |---|---|
