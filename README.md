@@ -27,8 +27,6 @@ The **highest score is unpacked first**.
 
 *Worked example:* Laptop bag (3 kg, fragility 5, priority 5) → 50 + 7.5 − 0.3 = **57.2**. Books (20 kg, fragility 1, priority 1) → 10 + 1.5 − 2 = **9.5**. The laptop bag is unpacked first.
 
-Constants are at the top of `app.py` (`PRIORITY_POINTS`, `FRAGILITY_POINTS`, `WEIGHT_CAP_KG`, `WEIGHT_DIVISOR`) so they are easily modifiable
-
 ---
 
 ## Chosen Algorithm
