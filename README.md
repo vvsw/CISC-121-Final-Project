@@ -31,7 +31,7 @@ The **highest score is unpacked first**.
 
 ## Chosen Algorithm
 
-**Merge Sort** (top-down, recursive, sorting by score from highest to lowest). I wrote it myself in `app.py`. It does not use `sorted()`, `list.sort()`, `min()`, `max()` or `x in list` anywhere in the sorting code. `sorted()` appears only in `test_app.py` to check the answers.
+**Merge Sort** (Does not use `sorted()`, `list.sort()`, `min()`, `max()` or `x in list` anywhere in the sorting code. `sorted()` appears only in `test_app.py` to check the answers).
 
 ### Why it fits this problem and dataset
 
