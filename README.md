@@ -76,6 +76,7 @@ The five kinds of step are **Start**, **Split** (a range is cut in half), **Comp
 
 ![demo.png]
 
+
 **Example run (4 items), copied from the app's step banners:**
 
 Input:
@@ -276,7 +277,7 @@ All tests are in `test_app.py` and pass (`Ran 37 tests ... OK`). `sorted()` is u
 
 ## Author & Acknowledgment
 
-**Author:** TODO: your name, student number, CISC 121 section
+**Author:** : Hansen Zou, 20595417, CISC 121 section 2
 
 **Sources**
 - Merge Sort and computational thinking: CISC 121 course notes and lectures.
@@ -286,6 +287,4 @@ All tests are in `test_app.py` and pass (`Ran 37 tests ... OK`). `sorted()` is u
 
 **AI use**
 
-TODO: edit this so it is accurate for what you did. Suggested wording:
-
-> I used Claude (an AI assistant made by Anthropic) to help build this project. Claude produced first drafts of `app.py`, `test_app.py`, `requirements.txt` and this README from the assignment PDF, after I chose the problem (Move-In Packing Priority) and asked for the simpler of the two algorithms (Merge Sort). I then read through the code, ran the app and the tests, deployed it on Render, took the screenshots, and checked that I can explain every function. The Merge Sort in `app.py` contains no built-in sorting.
+> I used Claude to help build this project. Claude produced first drafts of `app.py`, `test_app.py`, `requirements.txt` and the README from the project details PDF I provided, after I chose the problem (Move-In Packing Priority) and asked for the simpler of the two algorithms (Merge Sort). I then read through the code, ran the app and the tests, deployed it on Render, took the screenshots, and checked that I can explain every function. The Merge Sort in `app.py` contains no built-in sorting.
