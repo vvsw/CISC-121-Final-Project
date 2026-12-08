@@ -662,7 +662,7 @@ def add_random_item(text):
 
 
 with gr.Blocks(title="Move-In Packing Priority - Merge Sort") as demo:
-    gr.Markdown("# 📦 Move-In Packing Priority\n"
+    gr.Markdown("# Move-In Packing Priority\n"
                 "Decide which boxes to unpack first, and watch **Merge Sort** work it out step by step.")
     with gr.Accordion("How to use this app (read me first)", open=True):
         gr.Markdown(HOW_TO)
