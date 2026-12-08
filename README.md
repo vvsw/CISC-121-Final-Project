@@ -74,7 +74,7 @@ The five kinds of step are **Start**, **Split** (a range is cut in half), **Comp
 ## Demo
 
 
-![demo.png]
+![Demo Screenshot](demo.png)
 
 
 **Example run (4 items), copied from the app's step banners:**
