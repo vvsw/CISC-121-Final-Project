@@ -275,7 +275,7 @@ All tests are in `test_app.py` and pass (`Ran 37 tests ... OK`). `sorted()` is u
 
 ## Author & Acknowledgment
 
-**Author:** : Hansen Zou, 20595417, CISC 121 section 2
+**Author:** Hansen Zou, 20595417, CISC 121 section 2
 
 **Sources**
 - Merge Sort and computational thinking: CISC 121 course notes and lectures.
