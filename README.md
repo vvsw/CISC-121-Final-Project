@@ -2,7 +2,6 @@
 
 CISC 121 Final Project. A Gradio app that sorts a moving-day packing list with a hand-written **Merge Sort** and animates every split, comparison and merge.
 
-> **Before you submit:** search this file for `TODO` and fill in each one (links, screenshot, name, AI-use statement).
 
 ---
 
@@ -74,9 +73,8 @@ The five kinds of step are **Start**, **Split** (a range is cut in half), **Comp
 
 ## Demo
 
-**TODO: add a screenshot or GIF of a run from your deployed app, save it as `docs/demo.png`, and keep the line below.**
 
-![Demo screenshot of the app mid-sort](docs/demo.png)
+![Demo screenshot of the app mid-sort]
 
 **Example run (4 items), copied from the app's step banners:**
 
@@ -178,7 +176,7 @@ Requires **Python 3.10 or newer**.
 
 ```bash
 # 1. Get the code
-git clone <TODO: your GitHub repo URL>
+git clone <https://github.com/vvsw/CISC-121-Final-Project>
 cd <your-repo-folder>
 
 # 2. (Recommended) create a virtual environment
@@ -209,14 +207,14 @@ gradio==6.33.0
 | `requirements.txt` | Python dependencies (Gradio) |
 | `test_app.py` | 37 automated tests |
 | `README.md` | This document |
-| `docs/demo.png` | Screenshot used in the Demo section (TODO) |
+| `demo.png` | Screenshot used in the Demo section |
 
 ---
 
 ## Render Link
 
-**Live app:** TODO: paste your Render URL here, e.g. `https://your-app-name.onrender.com`
-**GitHub repo:** TODO: paste your GitHub URL here
+**Live app:** https://cisc-121-final-project.onrender.com/
+**GitHub repo:** https://github.com/vvsw/CISC-121-Final-Project
 
 How it was deployed (Render → New → **Web Service** → connect the GitHub repo):
 
@@ -267,14 +265,12 @@ All tests are in `test_app.py` and pass (`Ran 37 tests ... OK`). `sorted()` is u
 
 ### Manual browser checks
 
-**TODO: try these in your deployed app and tick them off.**
-
-- [ ] Click *Load example list*, then *Sort*. The animation starts by itself
-- [ ] *Pause*, *Next step*, *Previous step* and the step slider work
-- [ ] The speed slider changes how fast the animation plays
-- [ ] A typo in the list shows a red message and does not crash the page
-- [ ] *Add random item* 15 times, then once more (the 16th is refused)
-- [ ] The page is readable on a phone-sized window
+- [x] Click *Load example list*, then *Sort*. The animation starts by itself
+- [x] *Pause*, *Next step*, *Previous step* and the step slider work
+- [x] The speed slider changes how fast the animation plays
+- [x] A typo in the list shows a red message and does not crash the page
+- [x] *Add random item* 15 times, then once more (the 16th is refused)
+- [x] The page is readable on a phone-sized window
 
 ---
 
