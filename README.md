@@ -106,7 +106,7 @@ The **Load example list** button loads a 12-item list that sorts in 55 steps wit
 
 ## Problem Breakdown & Computational Thinking
 
-### Flowchart: the whole app (input → process → output)
+### Flowchart: whole app 
 
 ```mermaid
 flowchart TD
@@ -120,7 +120,7 @@ flowchart TD
     F --> I[Show the summary and the final table: unpack order and truck-loading order]
 ```
 
-### Flowchart: Merge Sort itself
+### Flowchart: Merge Sort 
 
 ```mermaid
 flowchart TD
@@ -135,7 +135,7 @@ flowchart TD
 
 ### The four pillars
 
-**Decomposition** (the smaller steps):
+**Decomposition**:
 1. Read the text box and split it into lines and fields.
 2. Validate every field and collect friendly error messages.
 3. Turn each valid line into an item and compute its priority score.
@@ -145,13 +145,13 @@ flowchart TD
 7. Draw one step as HTML (banner, bars, cards).
 8. Provide controls (play, pause, previous, next, slider, speed) and show the final table with an explanation.
 
-**Pattern recognition** (what repeats):
+**Pattern recognition**:
 - Every level of the recursion does the same thing: *split, sort the left half, sort the right half, merge*.
 - Every merge repeats the same loop: *compare the two front items, move the better one to the output, advance that run's pointer*, until one run is empty, then copy the rest of the other run.
 - The list is halved at each level, so there are about log₂(n) levels, and each level does at most n comparisons. That is where O(n log n) comes from.
 - In the animation, the same colour always means the same thing (blue = left, orange = right, green = merged).
 
-**Abstraction** (what is shown vs hidden):
+**Abstraction**:
 
 | Shown to the user | Hidden from the user |
 |---|---|
@@ -161,7 +161,7 @@ flowchart TD
 | The merged list growing, and the whole list as bars | Base-case calls on single items (they do nothing, so no step is shown) |
 | A plain-language summary and a final table | The raw step data structure |
 
-**Algorithm design** (input → processing → output, including the GUI):
+**Algorithm design**:
 - **Input:** a multi-line text box, one item per line as `label, weight_kg, fragility, priority`. Buttons: *Load example list*, *Add random item*, *Clear list*, *Sort my list with Merge Sort*.
 - **Data types:** each item is a Python `dict` `{"id": int, "label": str, "weight": float, "fragility": int, "priority": int, "score": float}`. The list being sorted is a Python `list` of these dicts. Each recorded step is also a `dict` (`kind`, `message`, `order`, `lo`, `mid`, `hi`, `left`, `right`, `out`, `picked`).
 - **Processing:** `parse_items()` validates → `priority_score()` → `merge_sort_with_steps()` sorts and records steps.
@@ -232,7 +232,7 @@ How it was deployed:
 
 All tests are in `test_app.py` and pass (`Ran 37 tests ... OK`). `sorted()` is used there only to compute the expected answer.
 
-### What I tried (expected vs actual)
+### What I tried
 
 | # | Test | Input | Expected | Actual | Result |
 |---|---|---|---|---|---|
