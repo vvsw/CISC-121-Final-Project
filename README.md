@@ -1,6 +1,6 @@
-# Move-In Packing Priority: a Merge Sort Visualizer
+# Move-In Packing Priority: Merge Sort Visualizer
 
-CISC 121 Final Project. A Gradio app that sorts a moving-day packing list with a hand-written **Merge Sort** and animates every split, comparison and merge.
+My CISC 121 final project. A Gradio app that sorts a moving day packing list with **Merge Sort** and animates every split, comparison and merge.
 
 
 ---
@@ -9,7 +9,7 @@ CISC 121 Final Project. A Gradio app that sorts a moving-day packing list with a
 
 **Move-In Packing Priority (problem 4).** Given a list of items (label, weight, fragility, priority), the app gives each item one *priority score*, sorts the items by that score, and shows the order in which to unpack them. Loading the truck is the same order in reverse.
 
-**The single priority score rule**
+**Priority score rule**
 
 ```
 score = 10 × priority + 1.5 × fragility − (weight in kg, capped at 30) ÷ 10
@@ -27,7 +27,7 @@ The **highest score is unpacked first**.
 
 *Worked example:* Laptop bag (3 kg, fragility 5, priority 5) → 50 + 7.5 − 0.3 = **57.2**. Books (20 kg, fragility 1, priority 1) → 10 + 1.5 − 2 = **9.5**. The laptop bag is unpacked first.
 
-The constants are at the top of `app.py` (`PRIORITY_POINTS`, `FRAGILITY_POINTS`, `WEIGHT_CAP_KG`, `WEIGHT_DIVISOR`) so the rule is easy to change.
+Constants are at the top of `app.py` (`PRIORITY_POINTS`, `FRAGILITY_POINTS`, `WEIGHT_CAP_KG`, `WEIGHT_DIVISOR`) so they are easily modifiable
 
 ---
 
@@ -74,7 +74,7 @@ The five kinds of step are **Start**, **Split** (a range is cut in half), **Comp
 ## Demo
 
 
-![Demo screenshot of the app mid-sort]
+![demo.png]
 
 **Example run (4 items), copied from the app's step banners:**
 
